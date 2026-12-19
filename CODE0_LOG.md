@@ -21,11 +21,13 @@
 - Centralized error handling and 404 responses.
 
 **Independent verification:**
-- MongoDB connection: Pending retest.
-- Health endpoint: Pending retest.
-- Invalid route handling: Pending retest.
+- MongoDB connection verified.
+- Health endpoint returned a successful response.
+- Invalid route handling verified.
 
-**Final outcome:** To be updated after successful testing.
+**Final outcome:** Backend configuration and error
+handling implemented and tested successfully.
+
 ## Activity 2: Authentication and Authorization Security Review
 
 **Tool:** Code0 VS Code Extension
@@ -45,7 +47,8 @@
 
 **Outcome:** Existing authentication design retained after evaluating the AI-generated recommendations.
 
-**Functional verification:** Pending completion of authentication and household access tests.
+**Functional verification:** Registration, login,JWT authentication and household management were tested successfully.
+
 ## Activity 3: Expense Splitting and Settlement Logic Review
 
 **Tool:** Code0 VS Code Extension
@@ -76,6 +79,7 @@ splitting, balance calculation, settlement calculation
 and payment suggestions passed the automated tests.
 
 **Known limitations:** Concurrent settlement requests are not transaction-protected. The greedy debt simplification algorithm produces valid payment suggestions without guaranteeing the globally optimal transaction count.
+
 ## Activity 4: React Frontend Architecture and Functionality Review
 
 **Tool:** Code0 VS Code Extension
@@ -99,6 +103,6 @@ and payment suggestions passed the automated tests.
 - Added explicit client-side settlement amount validation.
 - Improved mobile expense amount input.
 
-**Independent verification:** Pending functional testing of the updated components.
+**Independent verification:** Tested expense management, settlements, chore status updates and grocery checklist operations after implementing the selected improvements.
 
-**Final outcome:** Retained the existing frontend architecture while selecting minor improvements to validation, readability and usability.
+**Final outcome:** Frontend improvements implemented and verified successfully.

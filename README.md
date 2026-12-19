@@ -277,7 +277,7 @@ The following endpoints are relative to
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Sarayu-Ravuri/RoomSync.git
 cd RoomSync
 ```
 
